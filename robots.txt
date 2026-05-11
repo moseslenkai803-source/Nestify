@@ -1,0 +1,23 @@
+# Robots.txt for Nestify
+User-agent: *
+Allow: /
+
+# Allow specific crawlers
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+# Disallow bots that we don't want
+User-agent: AhrefsBot
+Disallow: /
+
+User-agent: SemrushBot
+Disallow: /
+
+# Sitemap
+Sitemap: https://nestify.io/sitemap.xml
+
+# Crawl delay (in seconds)
+Crawl-delay: 1
